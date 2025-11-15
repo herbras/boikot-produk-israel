@@ -1,7 +1,7 @@
 {
   "Fast Food": [
     "McDonalds",
-    "Kentucky Fried Chicken",
+    "Kentucky Fried Chicken (KFC)",
     "Pizza Hut",
     "Burger King",
     "Starbucks",
@@ -26,13 +26,13 @@
     "Fairy",
     "Colgate",
     "Listerine",
-    "Head & Shoulder"
+    "Head & Shoulders",
+    "Dove"
   ],
   "Snack": [
     "KitKat",
     "Magnum",
     "Oreo",
-    "Danone",
     "Lays",
     "Kraft",
     "Pringles",
@@ -43,7 +43,8 @@
     "Cheetos",
     "Milo",
     "M&Ms",
-    "Cornflakes"
+    "Snickers",
+    "Bounty"
   ],
   "Minuman": [
     "Aqua",
@@ -56,27 +57,35 @@
     "Nescafe",
     "Starbucks",
     "2 Tang",
-    "SodaStream"
+    "SodaStream",
+    "Frestea",
+    "Minute Maid",
+    "NutriBoost"
   ],
   "Penyedap Rasa": [
     "Royco",
-    "Knoor",
+    "Knorr",
     "Maggi"
   ],
   "Kecantikan": [
     "Garnier",
-    "Loreal",
+    "L'Oreal",
     "Nivea",
     "Ponds",
     "Vaseline",
     "The Body Shop",
-    "Victorias Secret",
+    "Victoria's Secret",
     "Clean & Clear",
-    "Maybeline",
-    "Estelauder",
+    "Maybelline",
+    "Estee Lauder",
     "Revlon",
     "Ahava",
-    "Bath & Body Works"
+    "Bath & Body Works",
+    "Clinique",
+    "MAC",
+    "Lancome",
+    "Moroccan Oil",
+    "Saboon"
   ],
   "Teh Kemasan": [
     "Sariwangi",
@@ -84,15 +93,17 @@
     "Nestea"
   ],
   "Pengharum": [
-    "Glade"
+    "Glade",
+    "Febreze"
   ],
   "Susu dan Sereal": [
     "Dancow",
     "Koko Crunch",
     "Nestle",
-    "Nesquick",
+    "Nesquik",
     "Kraft",
-    "Kellog's"
+    "Kellogg's",
+    "Corn Flakes"
   ],
   "Pakaian dan Sepatu": [
     "Zara",
@@ -100,42 +111,69 @@
     "Nike",
     "Adidas",
     "Calvin Klein",
-    "Levis",
+    "Levi's",
     "Chanel",
     "Gucci",
     "H&M",
     "GAP",
     "Marks & Spencer",
-    "Monster",
     "Boss",
-    "Hugo",
+    "Hugo Boss",
     "Timberland",
     "Giorgio Armani",
-    "AIA",
-    "II",
-    "Converse All Star",
+    "Converse",
     "DKNY",
-    "Lancome",
     "Tommy Hilfiger",
     "Champion",
-    "Reebok"
+    "Reebok",
+    "Lacoste",
+    "Valentino"
   ],
-  "Brand": [
-    "Danone",
-    "Unilever",
-    "Nokia",
+  "VPN & Teknologi Cloud": [
+    "CyberGhost VPN",
+    "Private Internet Access",
+    "ZenMate VPN",
+    "Microsoft Azure",
+    "Amazon Web Services (AWS)",
+    "Google Cloud"
+  ],
+  "Teknologi & Elektronik": [
+    "Microsoft",
+    "Intel",
+    "Hewlett Packard (HP)",
+    "Dell",
     "Motorola",
+    "Nokia",
+    "Siemens",
+    "IBM",
+    "Cisco",
+    "Oracle",
+    "Salesforce"
+  ],
+  "Gaming & Hiburan Digital": [
+    "Xbox",
+    "Xbox Game Pass",
+    "Minecraft",
+    "Call of Duty",
+    "Candy Crush",
+    "Activision Blizzard"
+  ],
+  "Otomotif": [
     "Ford",
     "Chevrolet",
-    "Siemens",
-    "Hewlett Packard (HP)"
+    "General Motors (GM)",
+    "Mercedes Benz",
+    "Caterpillar"
   ],
-  "Asuransi": [
-    "AXA"
+  "Asuransi & Keuangan": [
+    "AXA",
+    "Citigroup",
+    "AT&T"
   ],
   "Deodoran": [
     "Rexona",
-    "Dove"
+    "Dove",
+    "Axe"
   ],
   "Popok dan Pembalut": [
     "Pampers",
@@ -143,7 +181,8 @@
   ],
   "Kesehatan": [
     "Vicks",
-    "Scott"
+    "Scott",
+    "Johnson & Johnson"
   ],
   "Mall/Supermarket": [
     "Carrefour",
@@ -154,10 +193,18 @@
     "Bango",
     "ABC"
   ],
-  "Tontonan": [
+  "Media & Tontonan": [
     "Disney",
     "National Geographic",
     "Fox",
-    "CNN"
+    "CNN",
+    "Meta (Facebook)",
+    "Instagram",
+    "WhatsApp"
+  ],
+  "E-Commerce & Retail": [
+    "Amazon",
+    "eBay",
+    "Alibaba"
   ]
 }

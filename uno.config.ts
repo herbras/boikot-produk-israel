@@ -61,6 +61,12 @@ export default defineConfig({
     'i-tabler-device-tv',
     'i-tabler-category',
     'i-tabler-circle-check',
+    'i-tabler-cloud-lock',
+    'i-tabler-device-laptop',
+    'i-tabler-device-gamepad-2',
+    'i-tabler-car',
+    'i-tabler-coin',
+    'i-tabler-shopping-bag',
   ],
   theme: {
     extend: {
