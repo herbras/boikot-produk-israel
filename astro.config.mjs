@@ -1,6 +1,6 @@
 import { defineConfig } from "astro/config";
 import UnoCSS from "@unocss/astro";
-import vercel from "@astrojs/vercel/serverless";
+import cloudflare from "@astrojs/cloudflare";
 
 // https://astro.build/config
 export default defineConfig({
@@ -12,6 +12,8 @@ export default defineConfig({
       entrypoint: 'astro/assets/services/noop'
     }
   },
-  adapter: vercel({
-    imageService: true,})
+  adapter: cloudflare({
+    mode: 'directory',
+    imageService: 'passthrough'
+  })
 });
